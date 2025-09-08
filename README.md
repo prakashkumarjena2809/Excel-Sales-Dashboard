@@ -23,7 +23,7 @@ It provides insights into **category-wise sales, top customers, and weekly sales
 ---
 
 ## 📷 Dashboard Preview
-![Dashboard Screenshot](Weekly-Sales-Dashboard.png)
+![Dashboard Screenshot](Excel-Sales-Dashboard.png)
 
 ---
 
